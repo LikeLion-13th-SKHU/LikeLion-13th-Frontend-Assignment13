@@ -1,0 +1,7 @@
+.mapWrapper {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
